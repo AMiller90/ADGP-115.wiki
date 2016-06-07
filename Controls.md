@@ -1,3 +1,5 @@
+This game provides control functionality for keyboard and controller support. 
+
 **Keyboard Controls:**
 * Q - "Use Fireball"
 * E - Use Melee
@@ -15,7 +17,7 @@
 * B - Use Lightning
 * D'pad Up - Move Character Up 
 * D'pad Down - Move Character Down 
-* Dpad Right - Move Character Right 
+* D'pad Right - Move Character Right 
 * D'pad Left - Move Character Left 
 * RStick - Targets Enemy Unit 
 
