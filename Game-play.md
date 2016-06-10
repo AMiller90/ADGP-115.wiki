@@ -7,7 +7,7 @@
 **Progression**
 * As the waves progress the character gains more and more experience from killing mobs. The character can use his experience gains to level up and upgrade skills to become more powerful. When a skill is upgraded its base stats are increased, so that it can compete with the upgraded enemies. To progress to the next wave, the player must eliminate all enemies from the current wave. To Win the game, the player must survive all 10(currently) waves and prevent the base from being destroyed. If the player dies or the base is destroyed before the final wave is completed then it is game over.
 
-**Enemies*
+**Enemies**
 * There are 2 types of enemies so far in the game, Goblins and Goblin Mages. A Goblin will have a melee skill and will search for the player and try and kill him. The Goblin Mage, has a Fireball Skill and will head straight for the players' base to take it down. There are 2 ways that waves can spawn. One way is the user will click the Spawn wave button on the screen in the bottom right corner. The second way is that there is a timer located on the spawn wave button, if the user has not clicked the spawn wave button by the time the timer has reached 0, then the next wave will automatically spawn.
 
 
