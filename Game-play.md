@@ -5,7 +5,7 @@
 * The player is given the option to move and look around with the arrow keys as well as the analog stick with the controller. An enemy can be focused on by using the “F” key, which gives the player a good view of who he is focusing on. There is a third person camera view that focuses on the player. Pressing the "TAB" key gives the player the ability to switch targets based on his surroundings. 
 
 **Progression**
-* As the waves progress the character gains more and more experience from killing mobs. The character can use his experience gains to level up and upgrade moves to become more powerful. When a skill is upgraded its base stats are increased, so that it can compete with the upgraded enemies. To progress to the next wave, the player must eliminate all enemies from the current wave.
+* As the waves progress the character gains more and more experience from killing mobs. The character can use his experience gains to level up and upgrade skills to become more powerful. When a skill is upgraded its base stats are increased, so that it can compete with the upgraded enemies. To progress to the next wave, the player must eliminate all enemies from the current wave.
 
 **Co-op**
 
